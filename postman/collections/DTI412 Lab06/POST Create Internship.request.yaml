@@ -1,4 +1,24 @@
 $kind: http-request
-url: ""
-method: GET
+url: http://127.0.0.1:8000/api/v1/internships/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"student\": 1,\r
+
+    \    \"company_name\": \"KBU University\",\r
+
+    \    \"position\": \"IT Support\",\r
+
+    \    \"start_date\": \"2027-6-15\",\r
+
+    \    \"end_date\": \"2027-06-10\"\r
+
+    }"
+auth:
+  type: basic
+  credentials:
+    username: admin
+    password: "{{auth_password_15lx}}"
 order: 2000
